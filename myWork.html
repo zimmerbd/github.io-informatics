@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Work</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div class="top-bar">
+      <a href="index.html" class="home-button">Home</a>
+    </div>
+
+    <div class="my-work">
+      <div class="work-card">
+
+        <h2>Generative Art</h2>
+        <img src="Screenshot 2026-12-11 153330.png" alt="Generative art piece: a black star with a rainbow ring" height="200">
+        <p><a href="https://editor.p5js.org/zimmerbd/sketches/HWKFU2kmA" target="_blank">Open my sketch in the p5.js editor</a></p>
+        <p>This piece of art, which I later turned into my website's logo, was made from one square and one arc, repeated and rotated 12 times using a for loop and the rotate() function. I didn't exactly have an image in my head; it was mostly created by trial and error. With that being said, I think it looks really cool and shows what you can create using simple code, even if it was an accident.</p>
+
+        <h2>R Data Visualizations</h2>
+
+        <h4>Bar Graph</h4>
+        <img src="Screenshot 2026-12-11 173952.png" alt="Bar graph comparing words in episode descriptions" height="200">
+        <p>This bar chart counts how many Ted Lasso episode descriptions mention Ted, Nate, Roy and Jessica. Ted shows up far more than anyone else, with about 30 mentions, while Jessica barely appears at all. I learned how to make a horizontal bar chart in R and add my own colors and labels.</p>
+
+        <h4>Line Graph</h4>
+        <img src="Screenshot 2026-12-11 173930.png" alt="Line graph showing each episode's rating in the order it aired" height="200">
+        <p>This line graph shows each episode's rating in the order it aired. Most episodes stay between about 7.5 and 8.5, with a few big dips and a high point near the end of the series. Plotting the ratings in order made it easier to spot standout episodes than looking at the numbers in a table.</p>
+
+        <h4>Histogram</h4>
+        <img src="Screenshot 2026-12-11 173903.png" alt="Histogram showing how many episodes got each rating" height="200">
+        <p>This histogram shows how many episodes got each rating, using ratings from TVMaze. Most episodes are clustered around 8, and only a couple are below 7.5 or above 8.5. I learned that a histogram shows the overall spread of the data, while the line graph shows how it changes over time.</p>
+
+        <h2>My Song</h2>
+
+        <!-- the Strudel box appears here -->
+        <div id="strudel" style="height: 250px; overflow-y: auto; position: relative; text-align: left;"></div>
+
+        <p><em>Click inside the code and press Ctrl+Enter (Cmd+Enter on Mac) to play.</em></p>
+
+        <p><a href="https://strudel.cc/#Ly8gIlNhbXBsZXMgMiAtIEJlbiBaaW1tZXIiCnNhbXBsZXMoJ2dpdGh1Yjp0aWRhbGN5Y2xlcy9EaXJ0LVNhbXBsZXMnKQoKLy8gTUVMT0RZCgokOm5vdGUoIjMsIFtbZTMsZTRdIC0gYzQgLV0gW2UzIC0gZjMgYzRdIFstIGM0IGE0IC1dIFstIC0gLSAtXSo0IikgCiAgLnNvdW5kKCJzYXd0b290aCIpIC5hdHRhY2soMCkgIC5kZWNheSguMjUpIC5zdXN0YWluKDApICAucmVsZWFzZSguMykgIC5scGYoMzAwKSAgLmxwcSgwKSAgLmxwZW52KDMpIC5scGEoMCkgIC5scGQoLjE1KSAgLmxwcygwKSAgLmRlbGF5KC4yKSAgLmRlbGF5dGltZSguMjUpICAuZGVsYXlmZWVkYmFjayguMSkKCi8vIEJhY2tncm91bmQKLy8gVGhpcyBpcyBuZXcKCiQ6bm90ZSgiPGU0IH4gZzQgYTQgfiBnNCBlNCB%2BPiIpIC5zb3VuZCgic2luZSIpIC5nYWluKDAuMjUpIC5kZWxheSguMykKCiQ6bm90ZSgiPGMyIH4gZzIgfiBjMiB%2BIGExIH4%2BIikKICAuc291bmQoInNxdWFyZSIpIAogIC5scGYoNTAwKQogIC5nYWluKDAuNCkKCi8vIERSVU1TCgokOnNvdW5kKCI8aG91c2UqNCBob3VzZSoyIH4gaG91c2UqND4iKQoKLy8gUEVSQ1VTU0lPTgoKJDpzb3VuZCgibGVzcyo0IikuZ2FpbigwLjI1KQoKJDpzb3VuZCgiPH4gfiB%2BIGJlbmQgfiB%2BIGJlbmQgfiB%2BIH4gfiBiZW5kPiIpLmdhaW4oMC41KQoKLy8gIFNBTVBMRQoKJDpzb3VuZCgiIH4gfiBlY290b25lIF8gXyIpCiAgLnNsb3coMikKCi8vR3VpdGFyCi8vIGxvb2tlZCB1cCBob3cgdG8gY2hhbmdlIHRoZSBzb3VuZCB0byBnZXQgaXQgdG8gc291bmQgaG93IGkgd2FudGVkCgokOm5vdGUoIjxbZTQgZzQgYjQgZTVdIFtkNCBmNCBhNCBkNV0%2BIikKICAuc291bmQoImdtX2VsZWN0cmljX2d1aXRhcl9tdXRlZCIpCiAgLmdhaW4oMC43KQogIC5hdHRhY2soMC4wMSkKICAuZGVjYXkoMC4xMikKICAuc3VzdGFpbigwLjA1KQogIC5yZWxlYXNlKDAuMSkKCi8vIEhBUk1PTklDQQoKCgo%3D" target="_blank">Open my song in Strudel</a></p>
+
+        <p>When listening to music, I pay more attention to the beat and rhythm than to the lyrics (which does NOT help at karaoke), so I built this Strudel composition around its rhythm. It layers house drums, percussion, a sawtooth melody, a bass line, a background melody, and a muted electric guitar, each written as its own repeating pattern in code. One thing I learned was how to stack many different sounds and instruments that each loop on their own, and adjust things like volume and timing so they come together as one cohesive track instead of separate pieces playing at the same time.</p>
+          <br>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/@strudel/repl@latest"></script>
+    <script>
+      const songCode = `// "Samples 2 - Ben Zimmer"
+samples('github:tidalcycles/Dirt-Samples')
+
+// MELODY
+$:note("3, [[e3,e4] - c4 -] [e3 - f3 c4] [- c4 a4 -] [- - - -]*4")
+  .sound("sawtooth").attack(0).decay(.25).sustain(0).release(.3)
+  .lpf(300).lpq(0).lpenv(3).lpa(0).lpd(.15).lps(0)
+  .delay(.2).delaytime(.25).delayfeedback(.1)
+
+// BACKGROUND
+$:note("<e4 ~ g4 a4 ~ g4 e4 ~>").sound("sine").gain(0.25).delay(.3)
+
+$:note("<c2 ~ g2 ~ c2 ~ a1 ~>")
+  .sound("square")
+  .lpf(500)
+  .gain(0.4)
+
+// DRUMS
+$:sound("<house*4 house*2 ~ house*4>")
+
+// PERCUSSION
+$:sound("less*4").gain(0.25)
+
+$:sound("<~ ~ ~ bend ~ ~ bend ~ ~ ~ ~ bend>").gain(0.5)
+
+// SAMPLE
+$:sound(" ~ ~ ecotone _ _")
+  .slow(2)
+
+// GUITAR
+// looked up how to change the sound to get it to sound how i wanted
+$:note("<[e4 g4 b4 e5] [d4 f4 a4 d5]>")
+  .sound("gm_electric_guitar_muted")
+  .gain(0.7)
+  .attack(0.01)
+  .decay(0.12)
+  .sustain(0.05)
+  .release(0.1)
+`;
+
+      const editor = document.createElement('strudel-editor');
+      editor.setAttribute('code', songCode);
+      document.getElementById('strudel').append(editor);
+    </script>
+    <!-- Strudel was not working for me whatsoever, 
+    everything I did it just wouldn't show up so I searched up a YouTube video to help
+    It also turned all my text white so I had that video help me sort that out too--1>
+  </body>
+</html>
