@@ -1,6 +1,12 @@
+html {
+  background: white !important;
+}
+
+
 body {
   text-align: center;
   color: black !important;  
+  background: white !important;
 }
 
 
